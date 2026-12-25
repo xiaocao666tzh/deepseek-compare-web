@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Cloud, Radar } from 'lucide-react'
+import { ArrowUpRight, Cloud, Radar } from 'lucide-react'
 import { createRoot } from 'react-dom/client'
 import { identify } from './identify.js'
 import './style.css'
@@ -158,8 +158,15 @@ export default function IdentifyPage() {
 
 createRoot(document.getElementById('root')!).render(
   <main>
-    <h1><img src="/logo-192.png" width="52" height="52" alt="" />Deepseek 量化检测</h1>
-    <p>通过对比待测接口与官方样本的候选 token 概率分布，检查对数概率差是否呈现 1/16 步长的量化特征。</p>
+    <header className="page-header">
+      <div>
+        <h1><img src="/logo-192.png" width="52" height="52" alt="" />Deepseek 量化检测</h1>
+        <p>通过对比待测接口与官方样本的候选 token 概率分布，检查对数概率差是否呈现 1/16 步长的量化特征。</p>
+      </div>
+      <a className="github-link" href="https://github.com/xiaocao666tzh/deepseek-compare-web" target="_blank" rel="noopener noreferrer">
+        GitHub 项目 <ArrowUpRight aria-hidden="true" />
+      </a>
+    </header>
     <IdentifyPage />
   </main>
 )
