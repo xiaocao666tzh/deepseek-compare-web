@@ -1,0 +1,30 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.log
+!.env.example
+
+# 编辑器与本地工具配置
+.vscode/
+.idea/
+.codex/
+.claude/
+*.swp
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+desktop.ini
+
+# 私钥与证书
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 测试报告与构建缓存
+coverage/
+*.tsbuildinfo
+.vite/
