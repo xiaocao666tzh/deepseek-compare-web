@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowUpRight, Cloud, Radar } from 'lucide-react'
+import { Cloud, GitBranch, Radar, Star } from 'lucide-react'
 import { createRoot } from 'react-dom/client'
 import { identify } from './identify.js'
 import './style.css'
@@ -115,7 +115,7 @@ export default function IdentifyPage() {
       <section aria-live="polite">
         <div className="row">
           <span className="symbol reference"><Cloud /></span>
-          <div><h2>DeepSeek 官方基准</h2><small>deepseek-flash · 2026-12-19</small></div>
+          <div><h2>DeepSeek 官方基准</h2><small>deepseek-flash</small></div>
         </div>
         {result && (
           <>
@@ -156,6 +156,9 @@ export default function IdentifyPage() {
   )
 }
 
+const githubRepository = 'xiaocao666tzh/deepseek-compare-web'
+const githubUrl = `https://github.com/${githubRepository}`
+
 createRoot(document.getElementById('root')!).render(
   <main>
     <header className="page-header">
@@ -163,9 +166,14 @@ createRoot(document.getElementById('root')!).render(
         <h1><img src="/logo-192.png" width="52" height="52" alt="" />Deepseek 量化检测</h1>
         <p>通过对比待测接口与官方样本的候选 token 概率分布，检查对数概率差是否呈现 1/16 步长的量化特征。</p>
       </div>
-      <a className="github-link" href="https://github.com/xiaocao666tzh/deepseek-compare-web" target="_blank" rel="noopener noreferrer">
-        GitHub 项目 <ArrowUpRight aria-hidden="true" />
-      </a>
+      <div className="github-project">
+        <a className="github-repository" href={githubUrl} target="_blank" rel="noopener noreferrer">
+          <GitBranch aria-hidden="true" /> {githubRepository}
+        </a>
+        <a className="github-star" href={githubUrl} target="_blank" rel="noopener noreferrer" aria-label="前往 GitHub 为项目点 Star">
+          <Star aria-hidden="true" /> Star
+        </a>
+      </div>
     </header>
     <IdentifyPage />
   </main>
