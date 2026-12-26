@@ -77,3 +77,6 @@ npm run dev
 ## 许可证
 
 本项目采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](./LICENSE)。该许可证包含针对 Anthropic 及条款所定义的其他排除方的限制。具体适用范围以许可证原文为准。
+
+## 社区
+本项目认可 Linux.do 社区
